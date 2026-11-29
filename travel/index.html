@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Travel Timeline — Harsh Mahajan</title>
+    <meta name="description" content="Interactive world map and 4K travel photography by Harsh Mahajan." />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet" />
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.2/css/all.css"
+        integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr" crossorigin="anonymous" />
+
+    <link rel="shortcut icon" href="/files/favicon.ico" />
+    <link rel="stylesheet" href="css/travel.css?v=5" />
+</head>
+
+<body>
+    <!-- Soft Colorful Ambient Background -->
+    <div class="ambient-canvas" aria-hidden="true">
+        <div class="aurora-blob blob-1"></div>
+        <div class="aurora-blob blob-2"></div>
+        <div class="aurora-blob blob-3"></div>
+    </div>
+
+    <!-- Floating Minimal Header -->
+    <header class="top-bar">
+        <a href="/" class="brand-pill" title="Harsh Mahajan Portfolio">
+            <span class="brand-icon" aria-hidden="true"><i class="fas fa-globe-asia"></i></span>
+            <h1 class="brand-title">Travel Timeline</h1>
+        </a>
+
+        <div class="stats-pill" id="stats-pill" aria-live="polite">
+            <span class="stat-item"><span class="stat-dot dot-pink"></span><strong id="stat-countries">—</strong> Countries</span>
+            <span class="stat-sep">·</span>
+            <span class="stat-item"><span class="stat-dot dot-orange"></span><strong id="stat-places">—</strong> Places</span>
+            <span class="stat-sep">·</span>
+            <span class="stat-item"><span class="stat-dot dot-cyan"></span><strong id="stat-photos">—</strong> 4K Photos</span>
+        </div>
+    </header>
+
+    <!-- Main Interactive World Map Stage -->
+    <main class="map-stage" id="map-stage">
+        <svg id="world-map" role="img" aria-label="Interactive world travel map"></svg>
+
+        <!-- Loading indicator -->
+        <div class="map-loader" id="map-loader">
+            <div class="loader-spinner"></div>
+            <span>Unfolding the map…</span>
+        </div>
+
+        <!-- Subtle interaction hint -->
+        <div class="map-hint" id="map-hint">
+            <i class="fas fa-mouse-pointer"></i>
+            <span>Hover pins to preview · Click for 4K gallery · Scroll to zoom</span>
+        </div>
+
+        <!-- Floating Map Controls -->
+        <div class="map-controls" role="group" aria-label="Map zoom controls">
+            <button type="button" class="ctrl-btn" id="btn-zoom-in" title="Zoom in" aria-label="Zoom in">
+                <i class="fas fa-plus"></i>
+            </button>
+            <button type="button" class="ctrl-btn" id="btn-zoom-out" title="Zoom out" aria-label="Zoom out">
+                <i class="fas fa-minus"></i>
+            </button>
+            <div class="ctrl-divider"></div>
+            <button type="button" class="ctrl-btn" id="btn-fit-pins" title="Focus visited places"
+                aria-label="Focus visited places">
+                <i class="fas fa-crosshairs"></i>
+            </button>
+            <button type="button" class="ctrl-btn" id="btn-reset" title="Reset world view"
+                aria-label="Reset world view">
+                <i class="fas fa-expand-arrows-alt"></i>
+            </button>
+        </div>
+
+        <!-- Minimal Floating Search Bar with Predictive Suggestions -->
+        <div class="search-dock" id="search-dock">
+            <div class="search-results" id="search-results" role="listbox" aria-label="Matching destinations"></div>
+            <div class="search-pill" id="search-pill">
+                <i class="fas fa-search search-icon" aria-hidden="true"></i>
+                <input type="text" id="search-input" class="search-input" placeholder="Search places, countries, landmarks…"
+                    autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list"
+                    aria-expanded="false" aria-controls="search-results" aria-label="Search travel destinations" />
+                <kbd class="search-kbd" id="search-kbd" title="Press / to search">/</kbd>
+                <button type="button" class="search-clear" id="search-clear" aria-label="Clear search">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Floating Hover Tooltip Card -->
+    <div class="map-tooltip" id="map-tooltip" role="tooltip" aria-hidden="true">
+        <div class="tooltip-accent-bar" id="tooltip-accent"></div>
+        <div class="tooltip-thumb-wrap">
+            <img id="tooltip-thumb" src="" alt="" />
+            <span class="tooltip-count" id="tooltip-count"></span>
+        </div>
+        <div class="tooltip-body">
+            <div class="tooltip-title" id="tooltip-title"></div>
+            <div class="tooltip-meta" id="tooltip-meta"></div>
+            <div class="tooltip-cta">
+                <span>Open 4K gallery</span>
+                <i class="fas fa-arrow-right"></i>
+            </div>
+        </div>
+    </div>
+
+    <!-- Fullscreen Cinema 4K Photo Carousel Modal -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true"
+        aria-labelledby="lb-location-name">
+        <div class="lightbox-backdrop" id="lb-backdrop"></div>
+
+        <div class="lightbox-shell">
+            <!-- Modal Header -->
+            <div class="lb-header">
+                <div class="lb-location">
+                    <span class="lb-accent-dot" id="lb-accent-dot"></span>
+                    <div>
+                        <h2 id="lb-location-name"></h2>
+                        <div class="lb-subline">
+                            <span id="lb-region"></span>
+                            <span class="lb-sep">·</span>
+                            <a id="lb-coords" href="#" target="_blank" rel="noopener noreferrer"
+                                title="View exact spot on Google Maps">
+                                <i class="fas fa-map-pin"></i>
+                                <span id="lb-coords-text"></span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lb-actions">
+                    <span class="lb-badge-4k">4K UHD</span>
+                    <button type="button" class="lb-icon-btn is-hidden" id="lb-download-btn"
+                        title="Download original JPG" aria-label="Download original photo">
+                        <i class="fas fa-download"></i>
+                    </button>
+                    <button type="button" class="lb-icon-btn" id="lb-zoom-btn" title="Toggle 2× zoom (Z)"
+                        aria-label="Toggle 2x zoom">
+                        <i class="fas fa-search-plus"></i>
+                    </button>
+                    <button type="button" class="lb-icon-btn" id="lb-fullscreen-btn" title="Fullscreen (F)"
+                        aria-label="Toggle fullscreen">
+                        <i class="fas fa-expand"></i>
+                    </button>
+                    <button type="button" class="lb-icon-btn lb-close-btn" id="lb-close-btn" title="Close (Esc)"
+                        aria-label="Close gallery">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Main Photo Stage -->
+            <div class="lb-stage" id="lb-stage">
+                <button type="button" class="lb-nav lb-prev" id="lb-prev" aria-label="Previous photo">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+
+                <div class="lb-frame" id="lb-frame">
+                    <div class="lb-shimmer" id="lb-shimmer"></div>
+                    <img class="lb-img-blur" id="lb-img-blur" src="" alt="" aria-hidden="true" />
+                    <img class="lb-img-main" id="lb-img-main" src="" alt="" />
+                </div>
+
+                <button type="button" class="lb-nav lb-next" id="lb-next" aria-label="Next photo">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+
+            <!-- Caption & Filmstrip Footer -->
+            <div class="lb-footer">
+                <div class="lb-caption-bar">
+                    <div class="lb-caption-left">
+                        <span class="lb-photo-title" id="lb-photo-title"></span>
+                        <div class="lb-exif-row">
+                            <span id="lb-photo-date"><i class="far fa-calendar"></i> <span></span></span>
+                            <span id="lb-photo-camera"><i class="fas fa-camera"></i> <span></span></span>
+                        </div>
+                    </div>
+                    <div class="lb-counter" id="lb-counter">1 / 1</div>
+                </div>
+
+                <div class="lb-filmstrip" id="lb-filmstrip" role="tablist" aria-label="Photo thumbnails"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- D3 + TopoJSON (lightweight, zero API keys) -->
+    <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
+    <script src="js/travel.js?v=5"></script>
+</body>
+
+</html>

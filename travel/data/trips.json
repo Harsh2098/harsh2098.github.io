@@ -1,0 +1,771 @@
+{
+  "locations": [
+    {
+      "id": "sf-bay-area",
+      "name": "San Francisco Bay Area",
+      "region": "California, United States",
+      "country": "United States",
+      "countryId": "840",
+      "coordinates": [
+        -122.369,
+        37.832
+      ],
+      "date": "Jun 2025",
+      "accent": "#ef4444",
+      "photos": [
+        {
+          "src": "photos/sf-bay-area/golden-gate-bridge-fog.avif",
+          "thumb": "photos/sf-bay-area/thumbs/golden-gate-bridge-fog.avif",
+          "title": "Golden Gate Bridge in Coastal Fog",
+          "date": "Jun 28, 2025",
+          "coordinates": [
+            -122.4799,
+            37.8323
+          ],
+          "camera": "Pixel 8 Pro · ƒ/1.7 · ISO 21",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/Berkeley/PXL_20250629_002933102.jpg",
+          "originalSize": "1.6 MB"
+        },
+        {
+          "src": "photos/sf-bay-area/uc-berkeley-south-hall.avif",
+          "thumb": "photos/sf-bay-area/thumbs/uc-berkeley-south-hall.avif",
+          "title": "UC Berkeley — South Hall",
+          "date": "Jun 23, 2025",
+          "coordinates": [
+            -122.258,
+            37.8713
+          ],
+          "camera": "Pixel 8 Pro · ƒ/1.7 · ISO 14",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/Berkeley/PXL_20250624_012901227.jpg",
+          "originalSize": "2.7 MB"
+        },
+        {
+          "src": "photos/sf-bay-area/uc-berkeley-campus-walk.avif",
+          "thumb": "photos/sf-bay-area/thumbs/uc-berkeley-campus-walk.avif",
+          "title": "UC Berkeley — Campus Walk",
+          "date": "Jun 26, 2025",
+          "coordinates": [
+            -122.2595,
+            37.8716
+          ],
+          "camera": "Pixel 8 Pro · ƒ/1.7 · ISO 19",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/Berkeley/PXL_20250627_012416952.jpg",
+          "originalSize": "4.0 MB"
+        },
+        {
+          "src": "photos/sf-bay-area/google-bay-view-gbike.avif",
+          "thumb": "photos/sf-bay-area/thumbs/google-bay-view-gbike.avif",
+          "title": "Google Bay View Campus",
+          "date": "Jun 27, 2025",
+          "coordinates": [
+            -122.0775,
+            37.4265
+          ],
+          "camera": "Pixel 8 Pro · ƒ/2.0 · ISO 41",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/Berkeley/PXL_20250627_225527399.jpg",
+          "originalSize": "1.9 MB"
+        }
+      ]
+    },
+    {
+      "id": "maldives",
+      "name": "Maldives",
+      "region": "Indian Ocean",
+      "country": "Maldives",
+      "countryId": "462",
+      "coordinates": [
+        73.5093,
+        4.1755
+      ],
+      "date": "Jun 2023",
+      "accent": "#14b8a6",
+      "photos": [
+        {
+          "src": "photos/maldives/maldives-overwater-villas.avif",
+          "thumb": "photos/maldives/thumbs/maldives-overwater-villas.avif",
+          "title": "Overwater Villas & Sun Halo",
+          "date": "Jun 30, 2023",
+          "coordinates": [
+            73.5093,
+            4.1755
+          ],
+          "camera": "Pixel 6 · ƒ/2.2 · ISO 52",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/Maldives/PXL_20230630_033242755.jpg",
+          "originalSize": "2.2 MB"
+        },
+        {
+          "src": "photos/maldives/maldives-sunset-long-exposure.avif",
+          "thumb": "photos/maldives/thumbs/maldives-sunset-long-exposure.avif",
+          "title": "Lagoon Sunset — Long Exposure",
+          "date": "Jun 28, 2023",
+          "coordinates": [
+            73.5093,
+            4.1755
+          ],
+          "camera": "Pixel 6 · ƒ/2.2 · ISO 45",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/Maldives/PXL_20230628_130154104.LONG_EXPOSURE-01.COVER.jpg",
+          "originalSize": "1.7 MB"
+        },
+        {
+          "src": "photos/maldives/maldives-jetty-storm.avif",
+          "thumb": "photos/maldives/thumbs/maldives-jetty-storm.avif",
+          "title": "Monsoon Skies Over the Jetty",
+          "date": "Jun 25, 2023",
+          "coordinates": [
+            73.5093,
+            4.1755
+          ],
+          "camera": "4K UHD",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/Maldives/IMG_20230625_112223_209.jpg",
+          "originalSize": "707 KB"
+        },
+        {
+          "src": "photos/maldives/maldives-overwater-pavilion.avif",
+          "thumb": "photos/maldives/thumbs/maldives-overwater-pavilion.avif",
+          "title": "Overwater Pavilion at Dusk",
+          "date": "Jun 25, 2023",
+          "coordinates": [
+            73.5093,
+            4.1755
+          ],
+          "camera": "Pixel 6 · ƒ/1.9 · ISO 45",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/Maldives/PXL_20230624_124156891~2.jpg",
+          "originalSize": "2.0 MB"
+        },
+        {
+          "src": "photos/maldives/maldives-beach-watchtower.avif",
+          "thumb": "photos/maldives/thumbs/maldives-beach-watchtower.avif",
+          "title": "Beachfront Watchtower",
+          "date": "Jun 25, 2023",
+          "coordinates": [
+            73.5093,
+            4.1755
+          ],
+          "camera": "Pixel 6 · ƒ/1.9 · ISO 64",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/Maldives/PXL_20230625_044039042.jpg",
+          "originalSize": "2.1 MB"
+        },
+        {
+          "src": "photos/maldives/hulhumale-beach-morning.avif",
+          "thumb": "photos/maldives/thumbs/hulhumale-beach-morning.avif",
+          "title": "Hulhumalé Beach Morning",
+          "date": "Jun 24, 2023",
+          "coordinates": [
+            73.5448,
+            4.2141
+          ],
+          "camera": "Pixel 6 · ƒ/1.9 · ISO 40",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/Maldives/PXL_20230624_021306293.jpg",
+          "originalSize": "2.5 MB"
+        }
+      ]
+    },
+    {
+      "id": "singapore",
+      "name": "Singapore",
+      "region": "Singapore",
+      "country": "Singapore",
+      "countryId": "702",
+      "coordinates": [
+        103.8198,
+        1.3521
+      ],
+      "date": "2020 – 2025",
+      "accent": "#ec4899",
+      "photos": [
+        {
+          "src": "photos/singapore/tanjong-rhu-lookout-tower.avif",
+          "thumb": "photos/singapore/thumbs/tanjong-rhu-lookout-tower.avif",
+          "title": "Tanjong Rhu Lookout Tower",
+          "date": "May 13, 2023",
+          "coordinates": [
+            103.8733,
+            1.2989
+          ],
+          "camera": "Pixel 6 · ƒ/1.9 · ISO 507",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/Singapore/PXL_20230513_112515412~2.jpg",
+          "originalSize": "1.8 MB"
+        },
+        {
+          "src": "photos/singapore/milo-berlayer-boardwalk.avif",
+          "thumb": "photos/singapore/thumbs/milo-berlayer-boardwalk.avif",
+          "title": "Milo at Berlayer Waterfront",
+          "date": "Dec 10, 2025",
+          "coordinates": [
+            103.8051,
+            1.2623
+          ],
+          "camera": "Pixel 10 Pro XL · ƒ/2.8 · ISO 302",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/Singapore/PXL_20251210_103744297.jpg",
+          "originalSize": "5.2 MB"
+        },
+        {
+          "src": "photos/singapore/kent-ridge-park-trail.avif",
+          "thumb": "photos/singapore/thumbs/kent-ridge-park-trail.avif",
+          "title": "Kent Ridge Park — Port View Trail",
+          "date": "Jul 20, 2025",
+          "coordinates": [
+            103.7919,
+            1.2859
+          ],
+          "camera": "Pixel 8 Pro · ƒ/1.7 · ISO 21",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/Singapore/PXL_20250720_103731200.MP.jpg",
+          "originalSize": "8.4 MB"
+        },
+        {
+          "src": "photos/singapore/upper-peirce-reservoir-sunset.avif",
+          "thumb": "photos/singapore/thumbs/upper-peirce-reservoir-sunset.avif",
+          "title": "Upper Peirce Reservoir — Golden Path",
+          "date": "Oct 11, 2025",
+          "coordinates": [
+            103.8117,
+            1.3687
+          ],
+          "camera": "Pixel 10 Pro XL · ƒ/1.7 · ISO 42",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/Singapore/Upper%20Pierce%20Reservior%202.jpg",
+          "originalSize": "8.1 MB"
+        },
+        {
+          "src": "photos/singapore/upper-peirce-reservoir.avif",
+          "thumb": "photos/singapore/thumbs/upper-peirce-reservoir.avif",
+          "title": "Upper Peirce Reservoir",
+          "date": "Aug 23, 2025",
+          "coordinates": [
+            103.8065,
+            1.37
+          ],
+          "camera": "Pixel 8 Pro · ƒ/1.7 · ISO 18",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/Singapore/Upper%20Pierce%20Reservior.jpg",
+          "originalSize": "2.6 MB"
+        },
+        {
+          "src": "photos/singapore/raffles-marina-lighthouse.avif",
+          "thumb": "photos/singapore/thumbs/raffles-marina-lighthouse.avif",
+          "title": "Raffles Marina Lighthouse",
+          "date": "Apr 23, 2025",
+          "coordinates": [
+            103.6347,
+            1.3437
+          ],
+          "camera": "Pixel 8 Pro · ƒ/2.0 · ISO 46",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/Singapore/Marina%20Lighthouse.jpg",
+          "originalSize": "1.5 MB"
+        },
+        {
+          "src": "photos/singapore/vivocity-skypark.avif",
+          "thumb": "photos/singapore/thumbs/vivocity-skypark.avif",
+          "title": "VivoCity Sky Park & Cable Car",
+          "date": "Dec 3, 2022",
+          "coordinates": [
+            103.8222,
+            1.2644
+          ],
+          "camera": "Pixel 6",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/Singapore/Vivocity.jpg",
+          "originalSize": "1.7 MB"
+        },
+        {
+          "src": "photos/singapore/labrador-park-jetty.avif",
+          "thumb": "photos/singapore/thumbs/labrador-park-jetty.avif",
+          "title": "Labrador Nature Reserve Jetty",
+          "date": "Jul 17, 2022",
+          "coordinates": [
+            103.8022,
+            1.2654
+          ],
+          "camera": "4K UHD",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/Singapore/Labrador%20Park.jpg",
+          "originalSize": "2.0 MB"
+        },
+        {
+          "src": "photos/singapore/jurong-lake-gardens.avif",
+          "thumb": "photos/singapore/thumbs/jurong-lake-gardens.avif",
+          "title": "Jurong Lake Gardens — Twin Pagodas",
+          "date": "Dec 27, 2020",
+          "coordinates": [
+            103.7256,
+            1.3404
+          ],
+          "camera": "Pixel 3 XL · ƒ/1.8 · ISO 472",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/Singapore/Juron%20East%20Gardens.jpg",
+          "originalSize": "1.8 MB"
+        },
+        {
+          "src": "photos/singapore/marina-bay-skyline.avif",
+          "thumb": "photos/singapore/thumbs/marina-bay-skyline.avif",
+          "title": "Marina Bay Skyline at Night",
+          "date": "Aug 14, 2020",
+          "coordinates": [
+            103.8588,
+            1.2836
+          ],
+          "camera": "Pixel 3 XL · ƒ/1.8 · ISO 351",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/Singapore/Marina%20Bay.jpg",
+          "originalSize": "3.7 MB"
+        },
+        {
+          "src": "photos/singapore/macritchie-reservoir.avif",
+          "thumb": "photos/singapore/thumbs/macritchie-reservoir.avif",
+          "title": "MacRitchie Reservoir",
+          "date": "Apr 4, 2020",
+          "coordinates": [
+            103.8295,
+            1.3448
+          ],
+          "camera": "Pixel 3 XL · ƒ/1.8 · ISO 44",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/Singapore/MacRitchie%20Reservior.jpg",
+          "originalSize": "3.5 MB"
+        }
+      ]
+    },
+    {
+      "id": "jeju-south-korea",
+      "name": "Jeju Island",
+      "region": "Seogwipo, South Korea",
+      "country": "South Korea",
+      "countryId": "410",
+      "coordinates": [
+        126.2908,
+        33.3063
+      ],
+      "date": "Jun 2024",
+      "accent": "#84cc16",
+      "photos": [
+        {
+          "src": "photos/jeju-south-korea/jeju-city-sunset-skyline.avif",
+          "thumb": "photos/jeju-south-korea/thumbs/jeju-city-sunset-skyline.avif",
+          "title": "Jeju City Sunset Skyline",
+          "date": "Jun 20, 2024",
+          "coordinates": [
+            126.4819,
+            33.4874
+          ],
+          "camera": "Pixel 8 Pro",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/South%20Korea/PXL_20240620_110244766.NIGHT-EFFECTS.jpg",
+          "originalSize": "1.7 MB"
+        },
+        {
+          "src": "photos/jeju-south-korea/saryeoni-forest-path.avif",
+          "thumb": "photos/jeju-south-korea/thumbs/saryeoni-forest-path.avif",
+          "title": "Saryeoni Forest Cedar Boardwalk",
+          "date": "Jun 20, 2024",
+          "coordinates": [
+            126.625,
+            33.4389
+          ],
+          "camera": "Pixel 8 Pro · ƒ/1.7 · ISO 880",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/South%20Korea/PXL_20240620_011736300.jpg",
+          "originalSize": "4.3 MB"
+        },
+        {
+          "src": "photos/jeju-south-korea/songaksan-cliff-overlook.avif",
+          "thumb": "photos/jeju-south-korea/thumbs/songaksan-cliff-overlook.avif",
+          "title": "Songaksan Cliff & Hyeongjeseom View",
+          "date": "Jun 21, 2024",
+          "coordinates": [
+            126.2931,
+            33.2008
+          ],
+          "camera": "Pixel 8 Pro · ƒ/1.7 · ISO 19",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/South%20Korea/PXL_20240621_055244818.jpg",
+          "originalSize": "2.9 MB"
+        },
+        {
+          "src": "photos/jeju-south-korea/songaksan-coastal-trail.avif",
+          "thumb": "photos/jeju-south-korea/thumbs/songaksan-coastal-trail.avif",
+          "title": "Songaksan Coastal Trail",
+          "date": "Jun 21, 2024",
+          "coordinates": [
+            126.2908,
+            33.2032
+          ],
+          "camera": "Pixel 8 Pro · ƒ/1.7 · ISO 22",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/South%20Korea/PXL_20240621_053751337.jpg",
+          "originalSize": "4.2 MB"
+        },
+        {
+          "src": "photos/jeju-south-korea/osulloc-tea-fields.avif",
+          "thumb": "photos/jeju-south-korea/thumbs/osulloc-tea-fields.avif",
+          "title": "O'sulloc Green Tea Fields",
+          "date": "Jun 21, 2024",
+          "coordinates": [
+            126.2908,
+            33.3063
+          ],
+          "camera": "Pixel 8 Pro · ƒ/2.0 · ISO 43",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/South%20Korea/Tea%20Gardens.jpg",
+          "originalSize": "6.7 MB"
+        }
+      ]
+    },
+    {
+      "id": "busan-south-korea",
+      "name": "Busan",
+      "region": "Haeundae, South Korea",
+      "country": "South Korea",
+      "countryId": "410",
+      "coordinates": [
+        129.178,
+        35.1585
+      ],
+      "date": "Jun 2024",
+      "accent": "#f43f5e",
+      "photos": [
+        {
+          "src": "photos/busan-south-korea/haeundae-blueline-sky-capsule.avif",
+          "thumb": "photos/busan-south-korea/thumbs/haeundae-blueline-sky-capsule.avif",
+          "title": "Haeundae Blueline Park Sky Capsule",
+          "date": "Jun 17, 2024",
+          "coordinates": [
+            129.178,
+            35.1585
+          ],
+          "camera": "Pixel 8 Pro · ƒ/1.7 · ISO 25",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/South%20Korea/PXL_20240617_080342188.jpg",
+          "originalSize": "3.1 MB"
+        }
+      ]
+    },
+    {
+      "id": "sydney-harbour",
+      "name": "Sydney Harbour Bridge",
+      "region": "New South Wales, Australia",
+      "country": "Australia",
+      "countryId": "036",
+      "coordinates": [
+        151.2102,
+        -33.8547
+      ],
+      "date": "Nov 2026",
+      "accent": "#8b5cf6",
+      "photos": [
+        {
+          "src": "photos/sydney-harbour/sydney-harbour-bridge-1.avif",
+          "thumb": "photos/sydney-harbour/thumbs/sydney-harbour-bridge-1.avif",
+          "title": "Sydney Harbour Bridge",
+          "date": "Nov 22, 2026",
+          "coordinates": [
+            151.2102,
+            -33.8547
+          ],
+          "camera": "Pixel 10 Pro XL · ƒ/1.7 · ISO 431",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/Australia/Sydney%20Harbour%20Bridge%201.jpg",
+          "originalSize": "5.6 MB"
+        }
+      ]
+    },
+    {
+      "id": "twelve-apostles",
+      "name": "Twelve Apostles",
+      "region": "Great Ocean Road, Victoria",
+      "country": "Australia",
+      "countryId": "036",
+      "coordinates": [
+        143.1068,
+        -38.6662
+      ],
+      "date": "Nov 2026",
+      "accent": "#f97316",
+      "photos": [
+        {
+          "src": "photos/twelve-apostles/12-apostles-1.avif",
+          "thumb": "photos/twelve-apostles/thumbs/12-apostles-1.avif",
+          "title": "Twelve Apostles · View I",
+          "date": "Nov 14, 2026",
+          "coordinates": [
+            143.1044,
+            -38.6646
+          ],
+          "camera": "Pixel 10 Pro XL · ƒ/1.7 · ISO 22",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/Australia/12%20Apostles%201.jpg",
+          "originalSize": "6.0 MB"
+        },
+        {
+          "src": "photos/twelve-apostles/12-apostles-2.avif",
+          "thumb": "photos/twelve-apostles/thumbs/12-apostles-2.avif",
+          "title": "Twelve Apostles · View II",
+          "date": "Nov 14, 2026",
+          "coordinates": [
+            143.1046,
+            -38.665
+          ],
+          "camera": "Pixel 10 Pro XL · ƒ/1.7 · ISO 21",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/Australia/12%20Apostles%202.jpg",
+          "originalSize": "2.6 MB"
+        },
+        {
+          "src": "photos/twelve-apostles/12-apostles-3.avif",
+          "thumb": "photos/twelve-apostles/thumbs/12-apostles-3.avif",
+          "title": "Twelve Apostles · View III",
+          "date": "Nov 14, 2026",
+          "coordinates": [
+            143.1115,
+            -38.6691
+          ],
+          "camera": "Pixel 10 Pro XL · ƒ/1.7 · ISO 46",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/Australia/12%20Apostles%203.jpg",
+          "originalSize": "7.1 MB"
+        }
+      ]
+    },
+    {
+      "id": "cradle-mountain",
+      "name": "Cradle Mountain",
+      "region": "Tasmania, Australia",
+      "country": "Australia",
+      "countryId": "036",
+      "coordinates": [
+        145.9564,
+        -41.6496
+      ],
+      "date": "Nov 2026",
+      "accent": "#10b981",
+      "photos": [
+        {
+          "src": "photos/cradle-mountain/cradle-mountain-1.avif",
+          "thumb": "photos/cradle-mountain/thumbs/cradle-mountain-1.avif",
+          "title": "Cradle Mountain · View I",
+          "date": "Nov 21, 2026",
+          "coordinates": [
+            145.9564,
+            -41.6496
+          ],
+          "camera": "Pixel 10 Pro XL · ƒ/1.7 · ISO 41",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/Australia/Cradle%20Mountain%201.jpg",
+          "originalSize": "6.1 MB"
+        },
+        {
+          "src": "photos/cradle-mountain/cradle-mountain-2.avif",
+          "thumb": "photos/cradle-mountain/thumbs/cradle-mountain-2.avif",
+          "title": "Cradle Mountain · View II",
+          "date": "Nov 21, 2026",
+          "coordinates": [
+            145.946,
+            -41.6416
+          ],
+          "camera": "Pixel 10 Pro XL · ƒ/1.7 · ISO 18",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/Australia/Cradle%20Mountain%202.jpg",
+          "originalSize": "12.6 MB"
+        },
+        {
+          "src": "photos/cradle-mountain/cradle-mountain-3.avif",
+          "thumb": "photos/cradle-mountain/thumbs/cradle-mountain-3.avif",
+          "title": "Cradle Mountain · View III",
+          "date": "Nov 21, 2026",
+          "coordinates": [
+            145.9637,
+            -41.6538
+          ],
+          "camera": "Pixel 10 Pro XL · ƒ/1.7 · ISO 19",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/Australia/Cradle%20Mountain%203.jpg",
+          "originalSize": "8.0 MB"
+        },
+        {
+          "src": "photos/cradle-mountain/cradle-mountain-4.avif",
+          "thumb": "photos/cradle-mountain/thumbs/cradle-mountain-4.avif",
+          "title": "Cradle Mountain · View IV",
+          "date": "Nov 21, 2026",
+          "coordinates": [
+            145.9595,
+            -41.6535
+          ],
+          "camera": "Pixel 10 Pro XL · ƒ/1.7 · ISO 19",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/Australia/Cradle%20Mountain%204.jpg",
+          "originalSize": "8.7 MB"
+        }
+      ]
+    },
+    {
+      "id": "freycinet-tasmania",
+      "name": "Freycinet National Park",
+      "region": "Tasmania, Australia",
+      "country": "Australia",
+      "countryId": "036",
+      "coordinates": [
+        148.3183,
+        -42.1386
+      ],
+      "date": "Nov 2026",
+      "accent": "#06b6d4",
+      "photos": [
+        {
+          "src": "photos/freycinet-tasmania/wineglass-bay-1.avif",
+          "thumb": "photos/freycinet-tasmania/thumbs/wineglass-bay-1.avif",
+          "title": "Wineglass Bay",
+          "date": "Nov 18, 2026",
+          "coordinates": [
+            148.2934,
+            -42.155
+          ],
+          "camera": "Pixel 10 Pro XL · ƒ/1.7 · ISO 21",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/Australia/Wineglass%20Bay%201.jpg",
+          "originalSize": "3.5 MB"
+        },
+        {
+          "src": "photos/freycinet-tasmania/cape-tourville-lighthouse-1.avif",
+          "thumb": "photos/freycinet-tasmania/thumbs/cape-tourville-lighthouse-1.avif",
+          "title": "Cape Tourville Lighthouse",
+          "date": "Nov 18, 2026",
+          "coordinates": [
+            148.3433,
+            -42.1223
+          ],
+          "camera": "Pixel 10 Pro XL · ƒ/2.8 · ISO 143",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/Australia/Cape%20Tourville%20Lighthouse%201.jpg",
+          "originalSize": "8.1 MB"
+        }
+      ]
+    },
+    {
+      "id": "fiordland-nz",
+      "name": "Milford Sound & Fiordland",
+      "region": "South Island, New Zealand",
+      "country": "New Zealand",
+      "countryId": "554",
+      "coordinates": [
+        167.9137,
+        -44.8163
+      ],
+      "date": "Dec 2025",
+      "accent": "#2dd4bf",
+      "photos": [
+        {
+          "src": "photos/fiordland-nz/milford-sound.avif",
+          "thumb": "photos/fiordland-nz/thumbs/milford-sound.avif",
+          "title": "Milford Sound (Piopiotahi)",
+          "date": "Dec 3, 2025",
+          "coordinates": [
+            167.8164,
+            -44.6044
+          ],
+          "camera": "Pixel 10 Pro XL · ƒ/1.7 · ISO 35",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/New%20Zealand/PXL_20251202_203406063.jpg",
+          "originalSize": "5.8 MB"
+        },
+        {
+          "src": "photos/fiordland-nz/mirror-lakes-fiordland.avif",
+          "thumb": "photos/fiordland-nz/thumbs/mirror-lakes-fiordland.avif",
+          "title": "Mirror Lakes, Eglinton Valley",
+          "date": "Dec 2, 2025",
+          "coordinates": [
+            168.011,
+            -45.0282
+          ],
+          "camera": "Pixel 10 Pro XL · ƒ/1.7 · ISO 51",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/New%20Zealand/PXL_20251202_064005529.jpg",
+          "originalSize": "9.0 MB"
+        }
+      ]
+    },
+    {
+      "id": "roys-peak-wanaka",
+      "name": "Roys Peak, Wānaka",
+      "region": "Otago, New Zealand",
+      "country": "New Zealand",
+      "countryId": "554",
+      "coordinates": [
+        169.0481,
+        -44.6921
+      ],
+      "date": "Dec 2025",
+      "accent": "#3b82f6",
+      "photos": [
+        {
+          "src": "photos/roys-peak-wanaka/roys-peak-summit-panorama.avif",
+          "thumb": "photos/roys-peak-wanaka/thumbs/roys-peak-summit-panorama.avif",
+          "title": "Roys Peak Ridge Overlooking Lake Wānaka",
+          "date": "Dec 5, 2025",
+          "coordinates": [
+            169.0498,
+            -44.6891
+          ],
+          "camera": "Pixel 10 Pro XL · ƒ/1.7 · ISO 52",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/New%20Zealand/PXL_20251204_205253632.jpg",
+          "originalSize": "6.2 MB"
+        },
+        {
+          "src": "photos/roys-peak-wanaka/roys-peak-trail-lake-wanaka.avif",
+          "thumb": "photos/roys-peak-wanaka/thumbs/roys-peak-trail-lake-wanaka.avif",
+          "title": "Roys Peak Summit Panorama",
+          "date": "Dec 5, 2025",
+          "coordinates": [
+            169.0491,
+            -44.6943
+          ],
+          "camera": "Pixel 10 Pro XL · ƒ/1.7 · ISO 52",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/New%20Zealand/PXL_20251204_215458913.jpg",
+          "originalSize": "5.5 MB"
+        },
+        {
+          "src": "photos/roys-peak-wanaka/roys-peak-ridge-lake-wanaka.avif",
+          "thumb": "photos/roys-peak-wanaka/thumbs/roys-peak-ridge-lake-wanaka.avif",
+          "title": "Roys Peak Trail Above Lake Wānaka",
+          "date": "Dec 5, 2025",
+          "coordinates": [
+            169.0455,
+            -44.6928
+          ],
+          "camera": "Pixel 10 Pro XL · ƒ/1.7 · ISO 42",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/New%20Zealand/PXL_20251204_213500817.jpg",
+          "originalSize": "6.1 MB"
+        }
+      ]
+    },
+    {
+      "id": "mount-cook-nz",
+      "name": "Aoraki / Mount Cook",
+      "region": "Canterbury, New Zealand",
+      "country": "New Zealand",
+      "countryId": "554",
+      "coordinates": [
+        170.0996,
+        -43.7184
+      ],
+      "date": "Dec 2025",
+      "accent": "#38bdf8",
+      "photos": [
+        {
+          "src": "photos/mount-cook-nz/hooker-valley-track.avif",
+          "thumb": "photos/mount-cook-nz/thumbs/hooker-valley-track.avif",
+          "title": "Hooker Valley Track, Sealy Range",
+          "date": "Dec 6, 2025",
+          "coordinates": [
+            170.0996,
+            -43.7184
+          ],
+          "camera": "Pixel 10 Pro XL · ƒ/1.7 · ISO 18",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/New%20Zealand/PXL_20251205_195658065.jpg",
+          "originalSize": "8.1 MB"
+        }
+      ]
+    },
+    {
+      "id": "rotorua-nz",
+      "name": "Wai-O-Tapu, Rotorua",
+      "region": "North Island, New Zealand",
+      "country": "New Zealand",
+      "countryId": "554",
+      "coordinates": [
+        176.3697,
+        -38.3596
+      ],
+      "date": "Nov 2025",
+      "accent": "#f59e0b",
+      "photos": [
+        {
+          "src": "photos/rotorua-nz/wai-o-tapu-thermal-wonderland.avif",
+          "thumb": "photos/rotorua-nz/thumbs/wai-o-tapu-thermal-wonderland.avif",
+          "title": "Wai-O-Tapu Thermal Wonderland",
+          "date": "Nov 29, 2025",
+          "coordinates": [
+            176.3697,
+            -38.3596
+          ],
+          "camera": "Pixel 10 Pro XL · ƒ/1.7 · ISO 48",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/New%20Zealand/PXL_20251129_002352476.jpg",
+          "originalSize": "6.6 MB"
+        }
+      ]
+    }
+  ]
+}
