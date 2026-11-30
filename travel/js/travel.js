@@ -121,7 +121,7 @@
         try {
             const [worldData, tripsData] = await Promise.all([
                 d3.json("data/countries-50m.json"),
-                d3.json("data/trips.json?v=3"),
+                d3.json("data/trips.json?v=4"),
             ]);
 
             state.world = worldData;

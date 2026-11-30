@@ -68,6 +68,34 @@
       ]
     },
     {
+      "id": "abu-dhabi",
+      "name": "Abu Dhabi",
+      "region": "United Arab Emirates",
+      "country": "United Arab Emirates",
+      "countryId": "784",
+      "coordinates": [
+        54.4749,
+        24.4128
+      ],
+      "date": "Jul 2019",
+      "accent": "#fbbf24",
+      "photos": [
+        {
+          "src": "photos/abu-dhabi/sheikh-zayed-grand-mosque.avif",
+          "thumb": "photos/abu-dhabi/thumbs/sheikh-zayed-grand-mosque.avif",
+          "title": "Sheikh Zayed Grand Mosque at Night",
+          "date": "Jul 25, 2019",
+          "coordinates": [
+            54.4749,
+            24.4128
+          ],
+          "camera": "Pixel 3 XL · ƒ/1.8 · ISO 48",
+          "original": "https://pub-037c7457d42d44379020a2af499480f2.r2.dev/Travel%20Photos/Abu%20Dhabi/IMG_20190725_184410.jpg",
+          "originalSize": "1.6 MB"
+        }
+      ]
+    },
+    {
       "id": "maldives",
       "name": "Maldives",
       "region": "Indian Ocean",
